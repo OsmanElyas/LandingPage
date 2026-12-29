@@ -79,44 +79,19 @@
             </div>
         </section>
 
-        <section class="wrap contact">
+        <section id="contact" class="wrap contact">
             <div>
                 <h2>Contact</h2>
                 <p>Send me a message here or on <a href="https://www.linkedin.com/in/osman-elyas-77ab75249/">LinkedIn</a>.</p>
             </div>
-<div id ="contact" class = "contact_container">
-    <form onsubmit = "sendEmail(); reset(); return false;">
-        <h2>GET IN TOUCH</h2>
-        <input type = "text" id = "name" placeholder = "Your Name" required>
-        <input type = "text" id = "email" placeholder = "Email Address" required>
-        <input type = "text" id = "phone" placeholder = "Phone Number" required>
-        <textarea id ="message" rows ="4" placeholder = "How can I help you?"></textarea>
-        <button type ="Submit">Send</button>
-    </form>
-</div>
+
         </section>
     </main>
 
     <footer class="wrap">&copy; 2026 Osman Elyas</footer>
 
-<script src = "https://smtpjs.com/v3/smtp.js"></script>
-<script>
-    function sendEmail(){
-        Email.send({
-            secureToken: "db80def7-c466-4973-8856-abe58637bbf4",
 
-            To : 'osmanelyas03@gmail.com',
-            From : document.getElementById("email").value,
-            Subject : "New Contact Form Enquiry",
-            Body : "Name: " + document.getElementById("name").value
-             + "<br> Email: " + document.getElementById("email").value
-             + "<br> Phone no: " + document.getElementById("phone").value
-             + "<br> Message: " + document.getElementById("message").value
-        }).then(
-        message => alert("Message Sent Succesfully")
-        );
-        }
-</script>
+
 <script>
 (function () {
     var track = document.querySelector('.carousel');
