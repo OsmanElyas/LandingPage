@@ -2,60 +2,88 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing Page</title>
-    <link rel ='stylesheet' href = 'styles.css'>
+    <title>Osman Elyas · Software Engineer</title>
+    <meta name="description" content="Osman Elyas, software engineer at KPMG and Computer Science graduate from the University of Aberdeen.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class = "header-container">
-        <div class = "logo"><a href = "main.html">Header Logo</a></div>
-        <ul>
-        <li><a href = "#experience">About Me</a></li>
-        <li><a href = "#Skills">Projects</a></li>
-        <li><a href = "#contact">Contact Me</a></li>
-        <li><a href = "https://www.linkedin.com/in/osman-elyas-77ab75249/">LinkedIn</a></li>
-        </ul>
-    </div>
+    <header class="site-header">
+        <div class="wrap nav">
+            <a class="brand" href="#top">Osman Elyas</a>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+                <a href="https://www.linkedin.com/in/osman-elyas-77ab75249/">LinkedIn</a>
+            </nav>
+        </div>
+    </header>
 
+    <main id="top">
+        <section id="about" class="wrap hero">
+            <div>
+                <p class="eyebrow">Software engineer at KPMG</p>
+                <h1>Hello, I'm<br>Osman Elyas</h1>
+                <p class="intro">I studied Computer Science at the University of Aberdeen and graduated in 2026. Outside work, I build websites and like to travel.</p>
+                <div class="actions">
+                    <a class="btn primary" href="#projects">See my projects</a>
+                    <a class="btn" href="https://github.com/OsmanElyas">GitHub</a>
+                    <a class="btn" href="https://www.linkedin.com/in/osman-elyas-77ab75249/">LinkedIn</a>
+                </div>
+            </div>
+            <img class="portrait" src="images/osman.webp" width="880" height="1100" alt="Osman Elyas standing outdoors under a blue sky">
+        </section>
 
-  <div id = "experience" class = "hero-container">
-    <div class = "left-side">
-    <h1>Hello, Im Osman Elyas</h1>
-    <p>Software engineer at KPMG. I studied Computer Science at the University of Aberdeen and graduated in 2026. In my free time I build websites, learn new things and go to new places.</p>
-<!--     <button class="button">
-        
-      </button>  -->   
-</div>
-    <img src = ".//images/WhatsApp Image 2022-09-07 at 8.58.32 PM.jpeg">
-  </div>
+        <section id="projects" class="band">
+            <div class="wrap">
+                <div class="band-head">
+                    <h2>Projects</h2>
+                    <div class="arrows">
+                        <button type="button" class="arrow" data-dir="-1" aria-label="Previous project">&larr;</button>
+                        <button type="button" class="arrow" data-dir="1" aria-label="Next project">&rarr;</button>
+                    </div>
+                </div>
+                <div class="carousel" tabindex="0" role="region" aria-label="Projects, swipe or scroll sideways">
+                    <a class="card" href="https://github.com/OsmanElyas/nc-plus-one" draggable="false">
+                        <img src="images/card-nc-plus-one.webp" width="1200" height="750" alt="The Explore events page of NC Plus One">
+                        <div class="card-body">
+                            <h3>NC Plus One</h3>
+                            <p>An events and RSVP app with user accounts and JWT login.</p>
+                            <ul class="tags"><li>FastAPI</li><li>PostgreSQL</li><li>React</li><li>TypeScript</li></ul>
+                            <span class="more">View code &rarr;</span>
+                        </div>
+                    </a>
+                    <a class="card" href="https://github.com/craigstew/myRecipe" draggable="false">
+                        <img src="images/card-myrecipe.webp" width="1200" height="750" alt="The myRecipe home page">
+                        <div class="card-body">
+                            <h3>myRecipe</h3>
+                            <p>A Northcoders team project. My work included the recipe explore page with search and filters, recipe pages and login.</p>
+                            <ul class="tags"><li>Next.js</li><li>.NET</li><li>Team project</li></ul>
+                            <span class="more">View code &rarr;</span>
+                        </div>
+                    </a>
+                    <a class="card" href="https://github.com/OsmanElyas/BattleshipGame" draggable="false">
+                        <img src="images/card-battleships.webp" width="1200" height="750" alt="Battleships running in a terminal">
+                        <div class="card-body">
+                            <h3>Battleships</h3>
+                            <p>A command-line Battleships game where you choose the grid size and number of ships.</p>
+                            <ul class="tags"><li>Java</li><li>Maven</li></ul>
+                            <span class="more">View code &rarr;</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
 
-<!--   <div class = "education">
-      <h2>Education</h2>
-
-
-  </div> -->
-
-  <div id ="Skills" class = "bottom">
-    <h2>My other work</h2>
-    <hr>
-    <ul>
-        <div>
-        <li><a href = "https://github.com/OsmanElyas/nc-plus-one"><img src ="images/nc-plus-one.png" alt = "NC Plus One events page"></a></li>
-        <p>NC Plus One: events and RSVPs (FastAPI, React)</p>
-    </div>
-    <div>
-        <li><a href = "https://github.com/craigstew/myRecipe"><span class = "text-tile">myRecipe</span></a></li>
-        <p>myRecipe: team project (Next.js, .NET)</p>
-    </div>
-    <div>
-        <li><a href = "https://github.com/OsmanElyas/Battleships"><img src ="images/Battleships.png" alt = "Battleships game"></a></li>
-        <p>Java BattleShips Game</p>
-    </div>
-
-    </ul>
-    </div>
-
+        <section class="wrap contact">
+            <div>
+                <h2>Contact</h2>
+                <p>Send me a message here or on <a href="https://www.linkedin.com/in/osman-elyas-77ab75249/">LinkedIn</a>.</p>
+            </div>
 <div id ="contact" class = "contact_container">
     <form onsubmit = "sendEmail(); reset(); return false;">
         <h2>GET IN TOUCH</h2>
@@ -66,6 +94,11 @@
         <button type ="Submit">Send</button>
     </form>
 </div>
+        </section>
+    </main>
+
+    <footer class="wrap">&copy; 2026 Osman Elyas</footer>
+
 <script src = "https://smtpjs.com/v3/smtp.js"></script>
 <script>
     function sendEmail(){
@@ -84,9 +117,47 @@
         );
         }
 </script>
-
-    <h5>ad at the bottom</h5>
-
-
+<script>
+(function () {
+    var track = document.querySelector('.carousel');
+    var arrows = document.querySelectorAll('.arrow');
+    function step() { return track.querySelector('.card').offsetWidth + 24; }
+    function update() {
+        var max = track.scrollWidth - track.clientWidth;
+        arrows[0].disabled = track.scrollLeft <= 4;
+        arrows[1].disabled = track.scrollLeft >= max - 4;
+    }
+    arrows.forEach(function (b) {
+        b.addEventListener('click', function () { track.scrollBy({ left: step() * b.dataset.dir, behavior: 'smooth' }); });
+    });
+    var startX = null, startLeft = 0, moved = false;
+    track.addEventListener('pointerdown', function (e) {
+        if (e.pointerType !== 'mouse' || e.button !== 0) return;
+        startX = e.clientX; startLeft = track.scrollLeft; moved = false;
+    });
+    window.addEventListener('pointermove', function (e) {
+        if (startX === null) return;
+        var dx = e.clientX - startX;
+        if (Math.abs(dx) > 5) { moved = true; track.classList.add('dragging'); }
+        if (moved) track.scrollLeft = startLeft - dx;
+    });
+    function end(e) {
+        if (startX === null) return;
+        var dx = e.clientX - startX;
+        startX = null;
+        if (!moved) return;
+        var from = Math.round(startLeft / step());
+        var target = Math.abs(dx) > 50 ? from + (dx < 0 ? 1 : -1) : from;
+        track.classList.remove('dragging');
+        track.scrollTo({ left: target * step(), behavior: 'smooth' });
+    }
+    window.addEventListener('pointerup', end);
+    window.addEventListener('pointercancel', end);
+    track.addEventListener('click', function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
+    track.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+})();
+</script>
 </body>
-</html> 
+</html>
