@@ -48,20 +48,16 @@ h2 { margin:0 0 32px; font-size:36px; letter-spacing:-.02em; }
 .tags li { background:#eef1fd; color:#1d357f; border-radius:99px; padding:2px 11px; font-size:13px; font-weight:500; }
 .more { color:var(--accent); font-weight:600; font-size:15px; }
 
-.contact { display:grid; grid-template-columns:1fr 1.2fr; gap:64px; align-items:start; padding-block:88px; }
+.contact { padding-block:88px; }
 .contact p { color:var(--muted); margin:0; }
 .contact h2 { margin-bottom:16px; }
-form { display:flex; flex-direction:column; gap:14px; margin:0; padding:32px; background:#fff; border:1px solid var(--line); border-radius:18px; }
-form h2 { font-size:22px; margin:0 0 4px; }
-form input, form textarea { width:100%; padding:14px 16px; border:1px solid var(--line); border-radius:10px; background:var(--bg); font:inherit; font-size:16px; color:var(--ink); }
-form textarea { min-height:130px; resize:vertical; }
-form button { align-self:flex-start; padding:12px 34px; border:0; border-radius:10px; background:var(--accent); color:#fff; font:600 16px Inter, system-ui, sans-serif; cursor:pointer; }
 
 footer { border-top:1px solid var(--line); padding-block:28px 36px; color:var(--muted); font-size:14px; }
 
 @media (max-width: 900px) {
   .card { flex-basis:84%; }
-  .hero, .contact { grid-template-columns:1fr; gap:40px; padding-block:48px 56px; }
+  .hero { grid-template-columns:1fr; gap:40px; padding-block:48px 56px; }
+  .contact { padding-block:56px; }
   .portrait { justify-self:start; }
   .band { padding-block:56px; }
 }
@@ -72,6 +68,5 @@ footer { border-top:1px solid var(--line); padding-block:28px 36px; color:var(--
   .portrait { justify-self:center; }
   .actions { gap:8px; }
   .btn { padding:10px 15px; }
-  form { padding:22px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } .card { transition:none; } }
