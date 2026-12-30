@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="battleships.css">
 </head>
 <body>
     <header class="site-header">
@@ -80,11 +81,78 @@
         </section>
 
         <section id="contact" class="wrap contact">
-            <div>
-                <h2>Contact</h2>
-                <p>Send me a message here or on <a href="https://www.linkedin.com/in/osman-elyas-77ab75249/">LinkedIn</a>.</p>
+            <div class="contact-head">
+                <div>
+                    <h2>Contact</h2>
+                    <p>Send me a message on <a href="https://www.linkedin.com/in/osman-elyas-77ab75249/">LinkedIn</a>.</p>
+                </div>
             </div>
 
+            <div class="game" id="game">
+                <div class="game-head">
+                    <div>
+                        <p class="game-eyebrow">Play</p>
+                        <h3 class="game-title">Battleships</h3>
+                        <p class="game-sub">Five ships each, ten by ten. Sink the computer's fleet before it sinks yours.</p>
+                    </div>
+                    <dl class="game-stats">
+                        <div><dt>Shots</dt><dd id="stat-shots">0</dd></div>
+                        <div><dt>Hits</dt><dd id="stat-hits">0</dd></div>
+                        <div><dt><span class="lbl-wide">Enemy afloat</span><span class="lbl-narrow">Afloat</span></dt><dd id="stat-fleet">5/5</dd></div>
+                    </dl>
+                </div>
+
+                <p class="game-status" id="status" data-state="you" role="status" aria-live="polite"><span class="dot" aria-hidden="true"></span><span id="status-text">Place your fleet to begin.</span></p>
+
+                <div class="game-bar">
+                    <div class="level-row">
+                        <span class="ship-label">Level</span>
+                        <div class="levels" role="group" aria-label="Difficulty">
+                            <button type="button" class="lvl" data-level="easy" aria-pressed="false">Easy</button>
+                            <button type="button" class="lvl is-active" data-level="normal" aria-pressed="true">Normal</button>
+                            <button type="button" class="lvl" data-level="hard" aria-pressed="false">Hard</button>
+                        </div>
+                    </div>
+                    <div class="ship-row">
+                        <span class="ship-label" id="ship-label">Your ships</span>
+                        <div class="ships" id="ship-list"></div>
+                    </div>
+                    <div class="game-actions">
+                        <button type="button" class="gbtn" id="btn-rotate" aria-pressed="false">Rotate</button>
+                        <button type="button" class="gbtn primary" id="btn-random">Random<span class="lbl-wide"> fleet</span></button>
+                        <button type="button" class="gbtn" id="btn-new">New game</button>
+                    </div>
+                </div>
+
+                <div class="game-boards">
+                    <div class="board is-locked" id="enemy-board">
+                        <div class="board-head">
+                            <h4>Enemy waters</h4>
+                            <span class="board-hint" id="enemy-hint">Locked until your fleet is ready</span>
+                        </div>
+                        <div class="grid" id="enemy-grid" aria-label="Enemy waters"></div>
+                    </div>
+                    <div class="board" id="player-board">
+                        <div class="board-head">
+                            <h4>Your fleet</h4>
+                            <span class="board-hint" id="player-hint">Tap to place</span>
+                        </div>
+                        <div class="grid" id="player-grid" aria-label="Your fleet"></div>
+                    </div>
+                </div>
+
+                <div class="result" id="result" hidden>
+                    <div class="result-card">
+                        <p class="result-eyebrow">Battleships</p>
+                        <h4 id="result-title">You win</h4>
+                        <p id="result-text"></p>
+                        <div class="game-actions">
+                            <button type="button" class="gbtn primary" id="btn-again">Play again</button>
+                            <button type="button" class="gbtn" id="btn-view">See the board</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </section>
     </main>
 
@@ -134,5 +202,6 @@
     update();
 })();
 </script>
+<script src="battleships.js"></script>
 </body>
 </html>
